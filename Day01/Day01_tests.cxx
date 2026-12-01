@@ -3,8 +3,8 @@
 //
 //  https://adventofcode.com/2025
 //
-//  Created by vipermuffin on 12/01/2025.
-//  Copyright © 2025 vipermuffin. All rights reserved.
+//  Created by vipermuffin on 11/30/2024.
+//  Copyright © 2024 vipermuffin. All rights reserved.
 //
 
 #include "Day01.h"
@@ -35,7 +35,7 @@ TEST(Y2025_SolveDay1, FinalSolutionPartA) {
     if (!loadInput(input)) {
         GTEST_SKIP() << "Input file missing: " << AOC_INPUT_FILE;
     }
-    EXPECT_EQ("---", solvea(input));
+    EXPECT_EQ("1011", solvea(input));
 }
 
 TEST(Y2025_SolveDay1, FinalSolutionPartB) {
@@ -43,20 +43,5 @@ TEST(Y2025_SolveDay1, FinalSolutionPartB) {
     if (!loadInput(input)) {
         GTEST_SKIP() << "Input file missing: " << AOC_INPUT_FILE;
     }
-    EXPECT_EQ("---", solveb(input));
-}
-
-TEST(Y2025_Day1Example,Test1) {
-    int x = 0;
-    EXPECT_EQ(0,x);
-}
-
-TEST(Y2025_Day1Example,Test2) {
-    int x = 0;
-    EXPECT_EQ(0,x);
-}
-
-TEST(Y2025_Day1Example,Test3) {
-    int x = 0;
-    EXPECT_EQ(0,x);
+    EXPECT_EQ("5937", solveb(input));
 }
